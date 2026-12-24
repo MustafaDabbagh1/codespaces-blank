@@ -1,0 +1,11 @@
+---
+// The hero's right side: an empty stage where the stars build a payment card,
+// and the button that taps it. Shapes come from scripts/constellation.ts.
+---
+
+<div class="hcard fade-up" style="--i:3">
+  <div class="hcard__stage" data-stars="card" data-stars-leave="0.62" data-tap-card aria-hidden="true"></div>
+  <button class="hcard__tap" type="button" data-tap data-depart="2.4" aria-label="Tap the card to see a payment approved">
+    <span><i aria-hidden="true"></i><b data-tap-say aria-live="polite">Tap the card</b></span>
+  </button>
+</div>
